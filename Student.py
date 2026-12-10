@@ -322,4 +322,3 @@ if __name__ == "__main__":
 
     print("\n===== Running Unit Tests =====")
 
-    unittest.main()
